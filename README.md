@@ -11,16 +11,18 @@
 
 <p align="center">
   <a href="https://github.com/morphifacto/wagnet/releases/latest"><img src="https://img.shields.io/github/v/release/morphifacto/wagnet?label=%EC%B5%9C%EC%8B%A0%20%EB%B2%84%EC%A0%84&color=3B82F6&style=flat-square" alt="최신 버전"></a>
-  <img src="https://img.shields.io/badge/Windows%2011-64%EB%B9%84%ED%8A%B8-20242C?style=flat-square" alt="Windows 11 64비트">
+  <img src="https://img.shields.io/badge/Windows-11-20242C?style=flat-square" alt="Windows 11">
+  <img src="https://img.shields.io/badge/%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98-x64-20242C?style=flat-square" alt="x64">
   <img src="https://img.shields.io/badge/%EA%B0%80%EA%B2%A9-%EB%AC%B4%EB%A3%8C-E5484D?style=flat-square" alt="무료">
 </p>
 
 <p align="center">
-  <a href="https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe"><b>⬇&nbsp; 내려받기 (WagnetSetup.exe)</b></a>
-  &nbsp;·&nbsp;
-  <a href="https://github.com/morphifacto/wagnet/releases">바뀐 것</a>
-  &nbsp;·&nbsp;
-  <a href="#english">English</a>
+  <a href="https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe"><img src="https://img.shields.io/badge/%E2%AC%87%20%20%EB%8B%A4%EC%9A%B4%EB%A1%9C%EB%93%9C-Windows%2011%20%C2%B7%20x64-3B82F6?style=for-the-badge&labelColor=20242C" height="42" alt="다운로드 — Windows 11 · 64비트(x64)"></a>
+</p>
+
+<p align="center">
+  <sub><b>WagnetSetup.exe</b> · Windows 11 64비트 (x64) · 약 1 MB · .NET 10 실행 환경이 없으면 함께 설치해요</sub><br>
+  <sub><a href="https://github.com/morphifacto/wagnet/releases">버전별 바뀐 것</a> &nbsp;·&nbsp; <a href="#english">English</a></sub>
 </p>
 
 <br>
@@ -58,7 +60,7 @@
 
 ## 설치
 
-1. [**WagnetSetup.exe**](https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe) 를 받아 실행하고 「설치」를 눌러요.
+1. [**WagnetSetup.exe 다운로드**](https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe) 후 실행하고 「설치」를 눌러요.
    .NET 10 데스크톱 실행 환경이 없으면 Microsoft에서 받아 함께 설치해요.
 2. 아직 코드 서명이 없어서 Windows가 「Windows의 PC 보호」 창을 띄울 수 있어요 — 「추가 정보」 → 「실행」을 눌러 주세요.
 3. 다 되면 처음 실행 화면이 떠요. 그 창으로 바로 단축키를 눌러 봐도 돼요.
@@ -71,7 +73,7 @@
 
 ## 요구 사항
 
-- Windows 11 (64비트)
+- Windows 11, 64비트 (x64 — Intel·AMD)
 - .NET 10 데스크톱 실행 환경 — 설치할 때 없으면 자동으로 설치해요
 
 ## 개인정보
@@ -100,7 +102,7 @@ Wagnet은 개인정보를 모으거나 밖으로 보내지 않아요. 설정(`wa
 - Follows the Windows light/dark theme and accent color
 - Updates itself automatically (signed and checksum-verified)
 
-[**Download WagnetSetup.exe**](https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe) · Windows 11 64-bit · free to use under the [license agreement](LICENSE.txt) · the source code is not public.
+[**Download WagnetSetup.exe**](https://github.com/morphifacto/wagnet/releases/latest/download/WagnetSetup.exe) · Windows 11, 64-bit (x64) · about 1 MB · free to use under the [license agreement](LICENSE.txt) · the source code is not public.
 
 <br>
 

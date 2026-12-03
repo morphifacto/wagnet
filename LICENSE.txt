@@ -16,7 +16,7 @@ morphifacto의 서면 허락 없이 다음을 할 수 없습니다.
 소프트웨어와 그 아이콘·로고·화면 디자인·문서에 대한 모든 권리는 morphifacto에 있습니다. 이 계약은 사용할 권리만 드리며 소유권을 넘기지 않습니다.
 
 4. 개인정보
-소프트웨어는 개인정보를 모으거나 밖으로 보내지 않습니다. 진단 기록(wagnet.log)과 설정(wagnet.toml)은 이 PC 안에만 저장됩니다. 자동 업데이트를 켜 두면 하루에 한 번 GitHub(github.com)에서 새 버전 정보와 설치 파일을 받아 오며, 이때 개인정보는 보내지 않습니다(GitHub의 개인정보 처리방침이 적용됩니다). 설정 › 일반 › 업데이트에서 끌 수 있습니다. 설치 프로그램은 필요한 경우 .NET 실행 환경을 Microsoft에서 받으며, 그 실행 환경에는 Microsoft의 사용 조건이 적용됩니다.
+소프트웨어는 개인정보를 모으거나 밖으로 보내지 않습니다. 진단 기록(wagnet.log)과 설정(wagnet.toml)은 이 PC 안에만 저장됩니다. 자동 업데이트를 켜 두면 하루에 한 번 GitHub(github.com)에서 새 버전 정보와 설치 파일을 받아 오며, 이때 개인정보는 보내지 않습니다(GitHub의 개인정보 처리방침이 적용됩니다). 설정 > 일반 > 업데이트에서 끌 수 있습니다. 설치 프로그램은 필요한 경우 .NET 데스크톱 런타임을 Microsoft에서 받으며, 그 런타임에는 Microsoft의 사용 조건이 적용됩니다.
 
 5. 보증의 부인
 소프트웨어는 「있는 그대로」 제공됩니다. morphifacto는 상품성, 특정 목적에의 적합성, 오류가 없음, 다른 프로그램과의 호환성 등에 대해 명시적이든 묵시적이든 어떤 보증도 하지 않습니다.
@@ -29,6 +29,9 @@ morphifacto의 서면 허락 없이 다음을 할 수 없습니다.
 
 8. 준거법
 이 계약은 대한민국 법에 따릅니다.
+
+9. 언어
+이 계약은 여러 언어로 제공됩니다. 번역본과 한국어본의 내용이 다르면 한국어본을 따릅니다.
 
 문의: https://morphifacto.com
 
@@ -47,14 +50,14 @@ morphifacto grants you a non-exclusive, free-of-charge right to install and use 
 2. Restrictions
 Without morphifacto's prior written permission, you may not:
  - sell, rent, or redistribute the Software;
- - modify the Software, or reverse engineer, decompile or disassemble it, except to the extent permitted by applicable law;
+ - modify the Software, or, except to the extent permitted by applicable law, reverse engineer, decompile or disassemble it;
  - remove or alter copyright notices or this agreement.
 
 3. Ownership
 All rights in the Software, including its icons, logo, interface design and documentation, remain with morphifacto. This agreement grants a right of use only and transfers no ownership.
 
 4. Privacy
-The Software does not collect or transmit personal information. Diagnostic logs (wagnet.log) and settings (wagnet.toml) stay on this PC. If automatic updates are on, the Software checks GitHub (github.com) once a day and downloads new versions from there; no personal information is sent (GitHub's privacy statement applies). You can turn this off in Settings › General › Update. The installer may download the .NET runtime from Microsoft, which is subject to Microsoft's own terms.
+The Software does not collect or transmit personal information. Diagnostic logs (wagnet.log) and settings (wagnet.toml) stay on this PC. If automatic updates are on, the Software checks GitHub (github.com) once a day and downloads new versions from there; no personal information is sent (GitHub's privacy statement applies). You can turn this off in Settings > General > Updates. The installer may download the .NET Desktop Runtime from Microsoft, which is subject to Microsoft's own terms.
 
 5. Disclaimer of warranty
 THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE, ERROR-FREE OPERATION, OR COMPATIBILITY WITH OTHER SOFTWARE.
@@ -68,6 +71,9 @@ Your rights end automatically if you breach this agreement; you must then delete
 8. Governing law
 This agreement is governed by the laws of the Republic of Korea.
 
+9. Language
+This agreement is provided in several languages. If a translation differs from the Korean version, the Korean version prevails.
+
 Contact: https://morphifacto.com
 
 
@@ -80,7 +86,7 @@ Wagnet은 아래 구성 요소를 씁니다. 각 구성 요소에는 그 라이�
 Wagnet uses the following components, each under its own license.
 
 ■ .NET 10 Desktop Runtime — Microsoft Corporation, MIT License
-  설치 프로그램이 필요할 때 Microsoft에서 받아 설치합니다. https://dotnet.microsoft.com
+  설치 프로그램이 필요할 때 Microsoft에서 받아 설치합니다. The installer downloads it from Microsoft when needed. https://dotnet.microsoft.com
 
 ■ Tomlyn — 설정 파일(wagnet.toml) 읽기 · https://github.com/xoofx/Tomlyn
 Copyright (c) Alexandre Mutel. All rights reserved.
